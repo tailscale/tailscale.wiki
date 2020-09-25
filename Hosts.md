@@ -18,3 +18,9 @@ Tailscale on ...
   * subnet routing doesn't yet work: https://github.com/tailscale/tailscale/issues/451
 * QNAP NAS:
   * works: https://github.com/ivokub/tailscale-qpkg
+* Alpine:
+  * bug to make official package: https://github.com/tailscale/tailscale/issues/230
+
+Others: see [packaging label](https://github.com/tailscale/tailscale/labels/packaging)
+
+Something missing from this list? [File a bug](https://github.com/tailscale/tailscale/issues/new/choose) and let us know!
