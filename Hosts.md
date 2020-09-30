@@ -29,6 +29,7 @@ The 5 primary platforms that Tailscale runs on are:
 * [Illumos](https://illumos.org/)
   * works (code compiles, runs, we have active users)
   * Blog post: https://blog.shalman.org/tailscale-for-illumos/
+  * bug for more official support/packaging: https://github.com/tailscale/tailscale/issues/798
 * OpenBSD
   * works (code compiles, runs, we have active users)
 * FreeBSD
