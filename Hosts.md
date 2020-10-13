@@ -32,6 +32,7 @@ The 5 primary platforms that Tailscale runs on are:
   * bug for more official support/packaging: https://github.com/tailscale/tailscale/issues/798
 * OpenBSD
   * works (code compiles, runs, we have active users)
+  * https://rakhesh.com/linux-bsd/tailscale-on-openbsd/
 * FreeBSD
   * works (code compiles, runs, we have active users)
 * NetBSD
