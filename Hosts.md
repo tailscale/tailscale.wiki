@@ -67,6 +67,9 @@ The 5 primary platforms that Tailscale runs on are:
   * subnet routing doesn't yet work: https://github.com/tailscale/tailscale/issues/451
 * QNAP NAS:
   * works: https://github.com/ivokub/tailscale-qpkg
+* Netgear ReadyNAS:
+  * Debian-based; existing packages likely work?
+  * packaging request: https://github.com/tailscale/tailscale/issues/882
 
 ## Other
 
