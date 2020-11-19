@@ -2,7 +2,11 @@
 
 ## ACL
 
-Access Control List. See https://tailscale.com/kb/1018/acls
+Access Control List. They let you limit which nodes/users can access each other. See https://tailscale.com/kb/1018/acls
+
+## API
+
+Application programming interface. Tailscale's API is in development. For now, the `tailscale status --json` output from the CLI is sufficient for some people's needs.
 
 ## CLI
 
