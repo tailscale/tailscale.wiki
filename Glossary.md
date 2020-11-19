@@ -2,7 +2,7 @@
 
 ## ACL
 
-Access Control List. They let you limit which nodes/users can access each other. See https://tailscale.com/kb/1018/acls
+Access Control List. They are the input rules to a firewall that define which nodes/users can access each other. See https://tailscale.com/kb/1018/acls
 
 ## API
 
