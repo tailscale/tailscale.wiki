@@ -28,7 +28,7 @@ The 5 primary platforms that Tailscale runs on are:
   * works, but bug to make official package: https://github.com/tailscale/tailscale/issues/230
 * [Illumos](https://illumos.org/)
   * works (code compiles, runs, we have active users)
-  * Blog post: https://blog.shalman.org/tailscale-for-illumos/
+  * blog post: https://blog.shalman.org/tailscale-for-illumos/
   * bug for more official support/packaging: https://github.com/tailscale/tailscale/issues/798
 * OpenBSD
   * works (code compiles, runs, we have active users)
@@ -52,9 +52,10 @@ The 5 primary platforms that Tailscale runs on are:
 * Raspberry Pi
   * works: https://pkgs.tailscale.com/unstable/#raspbian-buster
 * OpenWrt:
-  * works: https://willangley.org/how-i-set-up-tailscale-on-my-wifi-router/ (OpenWrt 19.07)
+  * blog post: https://willangley.org/how-i-set-up-tailscale-on-my-wifi-router/ (OpenWrt 19.07)
   * bug to make official package & document it all: https://github.com/tailscale/tailscale/issues/724 
 * Ubiquiti EdgeRouter:
+  * blog post: https://tky.io/2020/11/running-tailscale-on-a-ubiquiti-edgerouter/
   * works: https://github.com/tailscale/tailscale/issues/243#issuecomment-692432446 ("ER-12 is mips and ER-10X is mipsle")
   * bug to make official package & document it all: https://github.com/tailscale/tailscale/issues/735 
 * PFsense/OPNsense:
