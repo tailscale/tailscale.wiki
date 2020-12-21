@@ -1,3 +1,6 @@
-To run Tailscale on Windows 7, be sure you have the XXXX hotfix installed:
+Tailscale on Windows 7 requires the Microsoft KB2921916 hotfix.
 
-* TODO
+Download it from:
+
+* 32-bit: TODO
+* 64-bit: TODO
