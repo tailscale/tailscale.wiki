@@ -58,9 +58,10 @@ The 5 primary platforms that Tailscale runs on are:
   * blog post: https://tky.io/2020/11/running-tailscale-on-a-ubiquiti-edgerouter/
   * works: https://github.com/tailscale/tailscale/issues/243#issuecomment-692432446 ("ER-12 is mips and ER-10X is mipsle")
   * bug to make official package & document it all: https://github.com/tailscale/tailscale/issues/735 
-* PFsense/OPNsense:
-  * Tailscale runs on FreeBSD and we have regular active connected FreeBSD users, so it should in theory run fine on PFsense/OPNsense
-  * bug to make official package & document it all: https://github.com/tailscale/tailscale/issues/787
+* PFsense:
+  * Tailscale run on FreeBSD and OPNsense (below) so it should work similarly
+* OPNsense:
+  * see https://tailscale.com/kb/1097/install-opnsense
 * Surface Pro X (windows/amd64):
   * doesn't work; needs arm64 TUN driver built: https://github.com/tailscale/tailscale/issues/462
 * Synology:
