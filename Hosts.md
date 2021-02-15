@@ -63,7 +63,7 @@ The 5 primary platforms that Tailscale runs on are:
 * OPNsense:
   * see https://tailscale.com/kb/1097/install-opnsense
 * Surface Pro X (windows/amd64):
-  * doesn't work; needs arm64 TUN driver built: https://github.com/tailscale/tailscale/issues/462
+  * works as of Tailscale 1.4: https://github.com/tailscale/tailscale/issues/462
 * Synology:
   * works: https://github.com/nirev/synology-tailscale
   * subnet routing doesn't yet work: https://github.com/tailscale/tailscale/issues/451
