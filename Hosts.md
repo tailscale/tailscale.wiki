@@ -75,6 +75,7 @@ The 5 primary platforms that Tailscale runs on are:
   * packaging request: https://github.com/tailscale/tailscale/issues/882
 * Home Assistant / Hassio
   * see https://github.com/tsujamin/hass-addons
+  * tracking bug: https://github.com/tailscale/tailscale/issues/1336
 
 ## Other
 
