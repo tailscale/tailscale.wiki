@@ -73,6 +73,8 @@ The 5 primary platforms that Tailscale runs on are:
 * Netgear ReadyNAS:
   * Debian-based; existing packages likely work?
   * packaging request: https://github.com/tailscale/tailscale/issues/882
+* Home Assistant / Hassio
+  * see https://github.com/tsujamin/hass-addons
 
 ## Other
 
