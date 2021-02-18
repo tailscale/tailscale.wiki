@@ -23,6 +23,8 @@ With Go 1.16, it's as easy as:
 $ go install tailscale.com/cmd/tailscale{,d}@main
 ```
 
+That'll put the binaries in `$(go env GOPATH)/bin`, so likely `$HOME/go/bin`. You can copy or symlink those binaries into your `$PATH`, or make your `$PATH` include that directory.
+
 ### Run the `tailscaled` (daemon)
 
 ```
