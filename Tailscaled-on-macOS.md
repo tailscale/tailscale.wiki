@@ -12,7 +12,7 @@ This page is about how to do (3), use `tailscaled` and `tailscale`.
 
 ## Install Go
 
-Install Go 1.15+ (Intel Macs) or Go 1.16+ (M1/Apple Silicon ARM macs), from https://golang.org/dl/ or HomeBrew, etc.
+Install Go 1.15+ (Intel Macs) or Go 1.16+ (M1/Apple Silicon ARM macs), from https://golang.org/dl/ or Homebrew, etc.
 
 We recommend Go 1.16.
 
