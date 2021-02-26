@@ -65,7 +65,7 @@ The 5 primary platforms that Tailscale runs on are:
 * Surface Pro X (windows/amd64):
   * works as of Tailscale 1.4: https://github.com/tailscale/tailscale/issues/462
 * Synology:
-  * works: https://github.com/nirev/synology-tailscale
+  * works: https://github.com/tailscale/tailscale-synology (courtesy [@nirev](https://github.com/nirev), who transferred it to the Tailscale GitHub org for co-maintenance with us)
   * subnet routing doesn't yet work: https://github.com/tailscale/tailscale/issues/451
 * QNAP NAS:
   * works: https://github.com/ivokub/tailscale-qpkg
