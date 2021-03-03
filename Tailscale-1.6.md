@@ -20,3 +20,5 @@
 ### Windows
 
 ### macOS
+
+* tailscaled now runs on macOS: https://github.com/tailscale/tailscale/wiki/Tailscaled-on-macOS
