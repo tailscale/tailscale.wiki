@@ -4,7 +4,8 @@
 
 * Default routes
 * IPv6
-* Portmapping (PMP only for now, not PCP or UPnP, but covers many popular devices: Google Wifi, etc. TODO: make a longer list)
+* Portmapping (NAT-PMP only for now, not PCP or UPnP, but covers many popular devices: Google Wifi, etc. TODO: make a longer list)
+  - Users behind pfSense/OPNsense will want to enable NAT-PMP in "Services")
 * SOCKS5 server
 * Userspace networking with `--tun=userspace-networking`, without requiring root.
 * Local API (currently just the `whois` handler)
