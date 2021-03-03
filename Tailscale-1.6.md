@@ -4,7 +4,7 @@
 
 * Default routes
 * IPv6
-* Portmapping
+* Portmapping (PMP only for now, not PCP or UPnP, but covers many popular devices: Google Wifi, etc. TODO: make a longer list)
 * SOCKS5 server
 * Userspace networking with `--tun=userspace-networking`, without requiring root.
 * Local API (currently just the `whois` handler)
