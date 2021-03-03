@@ -7,6 +7,7 @@
 * Portmapping
 * SOCKS5 server
 * Userspace networking with `--tun=userspace-networking`, without requiring root.
+* Local API (currently just the `whois` handler)
 
 ## Bug fixes, improvements
 
