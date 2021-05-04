@@ -18,7 +18,6 @@
 ## Windows
 * Behavior change: ForceDaemon now off by default, use “tailscale up --unattended” to get previous behavior
 * Windows systems can now serve as subnet routers and exit nodes. cmd.exe must be used to enable this: `tailscale up --advertise-exit-node` or `tailscale up --advertise-route=192.168.1.0/24`
-* Don’t log out when Windows GUI disconnects
 
 ## MacOS
 * MacOS systems can now serve as subnet routers and exit nodes using https://github.com/tailscale/tailscale/wiki/Tailscaled-on-macOS
