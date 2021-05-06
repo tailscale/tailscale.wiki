@@ -23,7 +23,6 @@
 * MacOS systems can now serve as subnet routers and exit nodes using https://github.com/tailscale/tailscale/wiki/Tailscaled-on-macOS
 * Fixed MacOS Big Sur DNS behavior when using an exit node
 * https://github.com/tailscale/tailscale/issues/1647
-* TODO(dgentry) - is LAN access changing?
 
 ## Synology
 * Synology systems can now serve as subnet routers and exit nodes.
