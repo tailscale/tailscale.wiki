@@ -29,6 +29,6 @@
 * Synology systems can now serve as subnet routers and exit nodes.
 
 
-# dgentry notes:
-* Coming soon: file transfer, will be in early access for a while
-* Coming soon: Split DNS, will introduce post 1.8.0
+# Coming soon
+* file transfer, will be in early access for a while
+* Split DNS, will introduce post 1.8.0
