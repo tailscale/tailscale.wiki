@@ -30,6 +30,5 @@
 
 
 # dgentry notes:
-* Not mentioning file transfer, will be in early access for a while
-* Not mentioning Split DNS, will introduce post 1.8.0
-* not mentioning Cloud Run, want ephemeral keys to be available first
+* Coming soon: file transfer, will be in early access for a while
+* Coming soon: Split DNS, will introduce post 1.8.0
