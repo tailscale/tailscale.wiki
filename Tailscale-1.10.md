@@ -16,4 +16,4 @@
 
 ## Linux
 - many fixes for various combinations of Linux NetworkManager, systemd-resolved, and resolvconf DNS support
-- support userspace-networking operation in AWS Lambda
+- support userspace-networking operation in AWS Lambda containers
