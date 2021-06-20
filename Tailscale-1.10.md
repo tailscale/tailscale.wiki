@@ -18,6 +18,7 @@
 ## Linux
 - many fixes for various combinations of Linux NetworkManager, systemd-resolved, and resolvconf DNS support
 - support userspace-networking operation in AWS Lambda containers
+- add RISC-V binaries
 
 ## iOS
 - support iOS 15
