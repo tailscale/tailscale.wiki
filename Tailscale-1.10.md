@@ -8,7 +8,6 @@
 
 # Platform-specific
 ## Windows
-- Unattended mode is now off by default
 - add UI to allow access to the local LAN while using an exit node
 
 ## MacOS
