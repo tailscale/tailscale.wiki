@@ -13,6 +13,7 @@
 ## MacOS
 - support MacOS 12
 - add UI to allow access to the local LAN while using an exit node
+- fixed use of Tailscale IP addresses as DNS servers
 
 ## Linux
 - many fixes for various combinations of Linux NetworkManager, systemd-resolved, and resolvconf DNS support
@@ -21,3 +22,7 @@
 
 ## iOS
 - support iOS 15
+- fixed use of Tailscale IP addresses as DNS servers
+
+## Android
+- fixed use of Tailscale IP addresses as DNS servers
