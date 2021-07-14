@@ -1,10 +1,14 @@
 # Bug fixes, improvements
-
+- fix saving of preferences in when bringing tailscale from down to up
+- clamp EDNS size when forwarding DNS queries
 
 # Platform-specific
 ## Windows
+- better DNS support for WSL2
+- UI toggle to allow LAN access while using an exit node
 
 ## MacOS
+- fix double escaping of filenames sent via Taildrop
 
 ## Linux
 - add MIPS64 binaries
@@ -12,3 +16,6 @@
 ## iOS
 
 ## Android
+
+## Synology
+- add packages for 88f6281, 88f6282, hi3535
