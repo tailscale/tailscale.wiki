@@ -13,6 +13,7 @@
 
 ## Linux
 - add MIPS64 binaries
+- print more useful error message from `tailscale up` if tailscaled is not running
 
 ## iOS
 
