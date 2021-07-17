@@ -1,7 +1,7 @@
 # Bug fixes, improvements
 - MagicDNS now uses DNS-over-HTTPS when querying popular upstream resolvers, so DNS queries aren't sent in the clear over the Internet.
 - Portmapper now supports UPnP mappings as another way to traverse NAT.
-- Support serverless container operation with AWS App Runner, Azure App Services, AWS Lightsail Containers, and (likely) other AWS container services built atop AWS Fargate infrastructure.
+- Support serverless container operation with AWS App Runner, Azure App Services, AWS Lightsail Containers, and other AWS container services built atop AWS Fargate infrastructure.
 - Fix saving of preferences when bringing tailscale from down to up.
 - Clamp EDNS size when forwarding DNS queries.
 
