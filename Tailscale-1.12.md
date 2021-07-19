@@ -9,6 +9,7 @@
 ## Windows
 - Improve DNS support for WSL2.
 - Add a UI toggle to allow LAN access while using an exit node.
+- Support Windows Server Core, with no UI.
 
 ## MacOS
 - Fix double escaping of filenames sent via Taildrop.
