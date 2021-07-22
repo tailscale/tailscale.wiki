@@ -15,6 +15,8 @@
 - Fix double escaping of filenames sent via Taildrop.
 
 ## Linux
+- Fix UDP forwarding for `--tun=userspace-networking` when functioning as a subnet router [#2302](https://github.com/tailscale/tailscale/issues/2302).
+- Fix several Resume-from-Suspend issues [#1591](https://github.com/tailscale/tailscale/issues/1591) [#1812](https://github.com/tailscale/tailscale/issues/1812).
 - Add MIPS64 binaries.
 - Print more useful error message from `tailscale up` if tailscaled is not running.
 
