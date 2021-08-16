@@ -1,1 +1,3 @@
-Allow access to local VMs/Containers while using an exit node.
+- If UPnP is supported by the local router, use it to open ports. Joins NAT-PMP and PCP support from earlier releases.
+- FreeBSD can now function as an exit node.
+- Allow access to local VMs and Docker Containers while using an exit node.
