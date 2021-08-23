@@ -6,3 +6,4 @@
 - FreeBSD can now function as an exit node.
 - Allow access to local VMs and Docker Containers while using an exit node.
 - Update to wintun 0.13.
+- The `tailscaled` daemon continues to log less (an ongoing effort each release)
