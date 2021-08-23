@@ -76,6 +76,8 @@ The 5 primary platforms that Tailscale runs on are:
 * Home Assistant / Hassio
   * see https://github.com/tsujamin/hass-addons
   * tracking bug: https://github.com/tailscale/tailscale/issues/1336
+* Ubiquiti Networks UniFi Dream Machine (UDM) Pro
+  * https://github.com/MinisculeGirraffe/Tailscale-UDMPro
 
 ## Other
 
