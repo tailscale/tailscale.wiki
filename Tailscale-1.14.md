@@ -5,4 +5,4 @@
   - The net effect is that 1.14 is substantially more likely to make a direct connection from residential/SMB environments, and not need to use a DERP Relay. Enabling NAT-PMP/UPnP support in the router will enable this.
 - FreeBSD can now function as an exit node.
 - Allow access to local VMs and Docker Containers while using an exit node.
-- update to wintun 0.13
+- Update to wintun 0.13.
