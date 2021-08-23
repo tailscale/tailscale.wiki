@@ -1,4 +1,8 @@
-- If UPnP is supported by the local router, use it to open ports. Joins NAT-PMP and PCP support from earlier releases.
+- Improved Portmapping to ask a firewall to open a port:
+  - [NAT-PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol) has been implemented for some time.
+  - This release adds support for [Port Control Protocol](https://en.wikipedia.org/wiki/Port_Control_Protocol) response to NAT-PMP, which some firewalls send. 
+  - If neither NAT-PMP nor PCP is present, fall back to [Universal Plug and Play Internet Gateway Device](https://en.wikipedia.org/wiki/Internet_Gateway_Device_Protocol) support.
+  - The net effect is that 1.14 is substantially more likely to make a direct connection, not need to use a DERP Relay. Enabling NAT-PMP/UPnP support in the router will enable this.
 - FreeBSD can now function as an exit node.
 - Allow access to local VMs and Docker Containers while using an exit node.
 - update to wintun 0.13
