@@ -1,12 +1,8 @@
 # tailscaled on macOS
 
-There are multiple ways to use Tailscale on macOS:
+There are [multiple ways to use Tailscale on macOS](https://tailscale.com/kb/1065/macos-variants/).
 
-1. The sandboxed GUI from the App Store: https://apps.apple.com/us/app/tailscale/id1475387142?mt=12
-2. The standalone GUI DMG (in development, not yet available)
-3. The open source `tailscaled` and `tailscale` CLI tools.
-
-This page is about how to do (3), use `tailscaled` and `tailscale`.
+This page is about how to use the open source, non-GUI `tailscaled` and `tailscale` binaries.
 
 # Requirements
 
