@@ -9,3 +9,6 @@
 
 ### macOS
 - onboarding?
+
+### Android
+- support Taildrop on older Android releases
