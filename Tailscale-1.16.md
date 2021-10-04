@@ -14,6 +14,7 @@
 
 ### macOS
 - onboarding?
+- super rare Wireguard packet loop network flood bug fixes when using a DNS server behind a subnet router when a macOS device resumes from sleep and the network changes (also iOS, but triggers less there)
 
 ### iOS
 - Turn the radio on less often to improve battery performance
