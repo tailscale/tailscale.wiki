@@ -10,7 +10,7 @@
 - Support containers with !CAP_NET_RAW and !CAP_NET_ADMIN (like CircleCI runners)
 
 ### Windows
-- Move state to C:\ProgramData
+- Move state to C:\ProgramData (also in 1.14.4)
 
 ### macOS
 - onboarding?
