@@ -13,5 +13,9 @@
 ### macOS
 - onboarding?
 
+### iOS
+- Turn the radio on less often to improve battery performance
+
 ### Android
 - support Taildrop on older Android releases
+- Turn the radio on less often to improve battery performance
