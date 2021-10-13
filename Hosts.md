@@ -33,6 +33,9 @@ The 5 primary platforms that Tailscale runs on are:
 * OpenBSD
   * works (code compiles, runs, we have active users)
   * https://rakhesh.com/linux-bsd/tailscale-on-openbsd/
+  * now in ports: https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/net/tailscale/ "OpenBSD 7.0 users will be able to pkg_add tailscale once 7.0 is released!"
+
+
 * FreeBSD
   * works (code compiles, runs, we have active users)
 * NetBSD
