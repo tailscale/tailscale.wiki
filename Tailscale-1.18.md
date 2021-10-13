@@ -1,0 +1,1 @@
+Support storing Tailscale state using AWS SSM (ex: `tailscaled -state arn:aws:ssm:eu-west-1:123456789:parameter/foo`)
