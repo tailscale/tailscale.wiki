@@ -1,1 +1,2 @@
-Support storing Tailscale state using AWS SSM (ex: `tailscaled -state arn:aws:ssm:eu-west-1:123456789:parameter/foo`)
+- Support storing Tailscale state using AWS SSM (ex: `tailscaled -state arn:aws:ssm:eu-west-1:123456789:parameter/foo`)
+- Improve UPnP discovery; eero devices now work, allowing a port to be opened for direct connections.
