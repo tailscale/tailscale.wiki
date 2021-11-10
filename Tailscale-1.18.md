@@ -1,3 +1,4 @@
+## Platform independent
 - Improve UPnP discovery; eero devices now work, allowing a port to be opened for direct connections (also in 1.16.2)
 - If unable to upload telemetry, limit amount buffered to 50MB
 - Retry more transient DNS errors, instead of passing the failure back to the client
