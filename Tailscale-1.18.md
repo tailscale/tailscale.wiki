@@ -7,6 +7,7 @@
 - Support storing Tailscale state using AWS SSM (ex: `tailscaled -state arn:aws:ssm:eu-west-1:123456789:parameter/foo`) (thank you Maxime VISONNEAU)
 - use AF_NETLINK messages to configure IP, not the `ip` command.
 - if resolvconf wrote /etc/resolv.conf but pointed it to systemd-resolved, use systemd-resolved for DNS not resolvconf
+- if NetworkManager wrote /etc/resolv.conf but pointed it to systemd-resolved, use systemd-resolved for DNS not NetworkManager
 - handle /etc/resolv.conf being a bind mount into a container, such that we cannot rename() it.
 
 ## iOS
