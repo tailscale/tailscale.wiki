@@ -3,6 +3,7 @@
 ## Platform independent
 - bug fixes, cleanups, log spam reduction
 - `tailscaled` now allows running the outgoing SOCKS5 and HTTP proxies on the same port.
+- the SOCKS5/HTTP proxies now allow connecting via subnet routers & exit nodes when run in `userspace-networking` mode
 - many more debug metrics available
 - added new `tailscale ip -1` flag
 
