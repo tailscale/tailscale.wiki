@@ -1,3 +1,5 @@
+**pre-release notes; Tailscale 1.20 is not yet out**
+
 ## Platform independent
 - 
 
