@@ -15,3 +15,7 @@
 
 ## Synology
 -
+
+## Android
+- Talkback support
+
