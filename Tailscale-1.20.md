@@ -6,6 +6,10 @@
 - the SOCKS5/HTTP proxies now allow connecting via subnet routers & exit nodes when run in `userspace-networking` mode
 - many more debug metrics available
 - added new `tailscale ip -1` flag
+- CLI now lets you select exit node by name
+- CLI now shows you which nodes are offering exit nodes
+- CLI now refuses to let you pick an invalid exit node (when connected)
+- packet filter now supports matching any IP protocol number (previously only TCP, UDP, ICMP and SCTP) when enabled in ACLs 
 
 ## Linux
 - `tailscale file cp` sends via the local tailscaled now, so it now supports `tailscaled` running in tun-free, `userspace-networking` mode (such as on Synology DSM7 unless you [enable TUN mode](https://tailscale.com/kb/1152/synology-outbound/))
