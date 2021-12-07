@@ -18,7 +18,7 @@
 -
 
 ## Synology
--
+- Taildrop send & receive works. To receive, create a shared folder named "Taildrop" and in Permissions, give the System user "tailscale" read/write access, then restart Tailscale.
 
 ## Android
 - Talkback support
