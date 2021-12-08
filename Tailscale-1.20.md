@@ -16,6 +16,9 @@
 ## Linux
 - `tailscale file cp` sends via the local tailscaled now, so it now supports `tailscaled` running in tun-free, `userspace-networking` mode (such as on Synology DSM7 unless you [enable TUN mode](https://tailscale.com/kb/1152/synology-outbound/))
 
+## FreeBSD
+- now supports running in a jail (if devd isn't available, it falls back to network status polling mode)
+
 ## iOS
 -
 
