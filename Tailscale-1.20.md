@@ -34,6 +34,6 @@
 
 ## Android
 - Talkback support
-- report in the UI when connectivity is lost
+- report in the UI when connectivity is lost; this functionality was present but broken in prior releases
 - implement DNS config reporting, no longer require fallback DNS to be configured in admin panel
 - add a menu selection to generate a bug report
