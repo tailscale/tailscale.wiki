@@ -24,7 +24,7 @@
 - now supports running in a jail (if devd isn't available, it falls back to network status polling mode)
 
 ## macOS
-- now supports operating as an exit node
+- GUI support for running an exit node
 
 ## iOS
 -
