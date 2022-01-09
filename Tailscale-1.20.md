@@ -27,7 +27,7 @@
 - GUI support for running an exit node
 
 ## iOS
--
+- send heartbeats less often, to conserve battery
 
 ## Synology
 - Taildrop send & receive works. To receive, create a shared folder named "Taildrop" and in Permissions, give the System user "tailscale" read/write access, then restart Tailscale.
@@ -37,3 +37,4 @@
 - report in the UI when connectivity is lost; this functionality was present but broken in prior releases
 - implement DNS config reporting, no longer require fallback DNS to be configured in admin panel
 - add a menu selection to generate a bug report
+- send heartbeats less often, to conserve battery
