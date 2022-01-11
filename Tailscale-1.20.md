@@ -31,6 +31,7 @@
 ## Android
 - New: Talkback support
 - New: Menu selection to generate a bug report
+- New: "Allow LAN Access" checkbox in Exit Node menu
 - Changed: Send heartbeats less often, to conserve battery
 - Changed: implement DNS config reporting, no longer require fallback DNS to be configured in admin panel
 - Fixed: Report in the UI when connectivity is lost; this functionality was present but broken in prior releases
