@@ -25,7 +25,8 @@ The 5 primary platforms that Tailscale runs on are:
 ## Other operating systems, distros
 
 * Alpine:
-  * works, but bug to make official package: https://github.com/tailscale/tailscale/issues/230
+  * see https://pkgs.alpinelinux.org/packages?name=tailscale
+  * prior bug about making a package: https://github.com/tailscale/tailscale/issues/230
 * [Illumos](https://illumos.org/)
   * works (code compiles, runs, we have active users)
   * blog post: https://blog.shalman.org/tailscale-for-illumos/
