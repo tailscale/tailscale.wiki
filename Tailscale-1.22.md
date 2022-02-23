@@ -9,13 +9,13 @@
 - TS_PERMIT_CERT_UID can contain a uid or username for `tailscale cert`
 
 ### Windows
-- add MSI installer
+- New: MSI installer
 - reject SIDs from deleted/invalid security principals to avoid `failed to look up user from userid` error
 
 ### Linux
-- more robust detection of systemd-resolved
-- efficiently parse extremely large `/proc/net/route` files
-- be more helpful in suggesting `tailscale --operator=USER` to use with taildrop
+- Fixed: more robust detection of systemd-resolved
+- Fixed: efficiently parse extremely large `/proc/net/route` files
+- Fixed: be more helpful in suggesting `tailscale --operator=USER` to use with Taildrop
 
 ### Synology
-- add `/var/packages/Tailscale/target/bin/tailscale configure-host` to restore needed permissions. We recommend adding this as a scheduled task at boot.
+- Changed: Added `/var/packages/Tailscale/target/bin/tailscale configure-host` to restore needed permissions. We recommend adding this as a scheduled task at boot.
