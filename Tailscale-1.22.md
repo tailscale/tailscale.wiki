@@ -4,6 +4,7 @@
 - `tailscale status --json | jq .TailnetName`
 - --auth-key and --authkey both work as `tailscale up` arguments
 - enable DERP Return Path Optimization (DRPO)
+- send heartbeats less often, similar to 1.20 change on mobile platforms
 
 ### Windows
 - add MSI installer
