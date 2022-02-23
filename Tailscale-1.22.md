@@ -1,10 +1,10 @@
 ## All Platforms
 
-- `tailscale status --json` now shows Tags and PrimaryRoutes for Peers
-- `tailscale status --json | jq .TailnetName`
-- --auth-key and --authkey both work as `tailscale up` arguments
 - enable DERP Return Path Optimization (DRPO)
-- send heartbeats less often, similar to 1.20 change on mobile platforms
+- send heartbeats less often, matching 1.20 change on mobile platforms
+- `tailscale status --json` now shows Tags and PrimaryRoutes for Peers
+- `tailscale status --json | jq .TailnetName` will show the name of the tailnet
+- --auth-key and --authkey both work as `tailscale up` arguments
 
 ### Windows
 - add MSI installer
@@ -12,9 +12,8 @@
 
 ### Linux
 - more robust detection of systemd-resolved
-- efficiently parse large `/proc/net/route` such as a tailscale node fortunate to have an Internet backbone connection
-- be more helpful in suggesting `tailscale --operator=USER`
+- efficiently parse large `/proc/net/route` such as a tailscale node fortunate enough to have a direct Internet backbone connection
+- be more helpful in suggesting `tailscale --operator=USER` to use with taildrop
 
 ### Synology
-- add `tailscale configure-host` to prep a Synology device at boot
-
+- add `/var/packages/Tailscale/target/bin/tailscale configure-host` to restore needed permissions. We recommend adding this as a scheduled task at boot.
