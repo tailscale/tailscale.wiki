@@ -14,7 +14,7 @@
 
 ### Linux
 - more robust detection of systemd-resolved
-- efficiently parse large `/proc/net/route` such as a tailscale node fortunate enough to have a direct Internet backbone connection
+- efficiently parse extremely large `/proc/net/route` files
 - be more helpful in suggesting `tailscale --operator=USER` to use with taildrop
 
 ### Synology
