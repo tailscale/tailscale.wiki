@@ -1,6 +1,6 @@
 ## All Platforms
 
-- enable DERP Return Path Optimization (DRPO)
+- enable DERP Return Path Optimization (DRPO), allowing an existing DERP connection to be used for return traffic to remove one round trip time of latency
 - send heartbeats less often, matching 1.20 change on mobile platforms
 - `tailscale status --json` now shows Tags and PrimaryRoutes for Peers
 - `tailscale status --json | jq .TailnetName` will show the name of the tailnet
