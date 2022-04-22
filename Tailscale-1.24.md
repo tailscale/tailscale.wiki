@@ -1,6 +1,5 @@
 ## All Platforms
 - improve netstack performance via better GC tuning
-- Initial support for getting OIDC ID Tokens
 - Initial support for site-relative IPv4 addressing using IPv6
 - MagicDNS: PTR records for TS service IPs
 - First for-keepsies deployment of ts2021 protocol
@@ -15,6 +14,12 @@
 
 ### Windows
 - improve HTTPS proxy handling
+- fix naming in MSI installer
+
+
+### macOS
+- fix CLI in macSys build
+- make quit on termination more reliable, helps with restart after upgrade
 
 ### iOS
 
