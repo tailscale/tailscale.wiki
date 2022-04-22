@@ -16,12 +16,12 @@
 - improve HTTPS proxy handling
 - fix naming in MSI installer
 
-
 ### macOS
 - fix CLI in macSys build
 - make quit on termination more reliable, helps with restart after upgrade
 
 ### iOS
+- make quit on termination more reliable, helps with restart after upgrade
 
 ### Android
 - add Android TV support
