@@ -27,5 +27,8 @@
 - add Android TV support
 - fix and reintroduce Talkback support
 
+### Synology
+- improve HTTPS proxy handling
+
 ### FreeBSD
 - fix portmapping support
