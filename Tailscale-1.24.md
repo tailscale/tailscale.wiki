@@ -1,0 +1,26 @@
+## All Platforms
+- improve netstack performance via better GC tuning
+- Initial support for getting OIDC ID Tokens
+- Initial support for site-relative IPv4 addressing using IPv6
+- MagicDNS: PTR records for TS service IPs
+- First for-keepsies deployment of ts2021 protocol
+- build with Go 1.18
+- tsnet now supports providing a custom ipn.StateStore.
+
+### Linux
+- taildrop: add file get --loop
+- taildrop: add file get --conflict=(skip|overwrite|rename)
+- default to userspace-networking mode on [gokrazy](https://gokrazy.org/)
+- set tailscale0 link speed to UNKNOWN, not 1Gbps.
+
+### Windows
+- improve HTTPS proxy handling
+
+### iOS
+
+### Android
+- add Android TV support
+- fix and reintroduce Talkback support
+
+### FreeBSD
+- fix portmapping support
