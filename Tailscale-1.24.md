@@ -11,6 +11,7 @@
 - taildrop: add file get --conflict=(skip|overwrite|rename)
 - default to userspace-networking mode on [gokrazy](https://gokrazy.org/)
 - set tailscale0 link speed to UNKNOWN, not 1Gbps.
+- Attempt to load the xt_mark kernel module when it is not present.
 
 ### Windows
 - improve HTTPS proxy handling
