@@ -9,7 +9,7 @@
 ### Windows
 - fix MagicDNS lookup of own hostname
 - fix handling of >50 Split DNS domains
-- resolve one source of shutdown delay (may be one more still)
+- resolve one source of shutdown delay (may still be more)
 - add TS_NOLAUNCH property to allow admins to deploy silent MSI installs without automatically starting the GUI.
 
 ### macOS
