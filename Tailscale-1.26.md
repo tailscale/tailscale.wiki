@@ -13,7 +13,7 @@
 - add TS_NOLAUNCH property to allow admins to deploy silent MSI installs without automatically starting the GUI.
 
 ### macOS
-- add Split DNS support when using Tailscaled-on-macOS
+- [Tailscaled-on-macOS](https://tailscale.com/kb/1065/macos-variants/) now supports MagicDNS (including Split DNS)
 
 ### iOS
 - add bug report UI
