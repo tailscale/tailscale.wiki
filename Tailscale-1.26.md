@@ -1,5 +1,5 @@
 ## All Platforms
-- Added `tailscale ping -peerapi` to check connectivity to the PeerAPI.
+- Added `tailscale ping --peerapi <peer>` to check connectivity to a peer using the PeerAPI.
 - tailscale.com/client/tailscale package refactored w/ LocalClient type
 - allow LoginInteractive via localapi
 - MagicDNS supports DNS/TCP and handling IP fragmented UDP frames
