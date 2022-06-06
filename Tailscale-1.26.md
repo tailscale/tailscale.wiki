@@ -16,6 +16,7 @@
 
 ### macOS
 - [Tailscaled-on-macOS](https://tailscale.com/kb/1065/macos-variants/) now supports MagicDNS (including Split DNS)
+- Initial release of a standalone macOS client, which is independent of the App Store, in the [stable track](https://pkgs.tailscale.com/stable/#macos)
 
 ### iOS
 - add bug report UI
