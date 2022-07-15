@@ -10,18 +10,19 @@
 - fix Tailscale SSH support for Arch Linux
 
 ### Windows
-- set registry values to not send DNS changes concerning our interface to AD domain controllers.
-- update Windows split DNS settings to work alongside other NRPT entries set by group policy.
-- suppress nonfunctional link-local IPv6 addresses on Tailscale interface, Powershell `ping (hostname)` now works correctly.
+- set registry values to not send DNS changes concerning our interface to AD domain controllers
+- update Windows split DNS settings to work alongside other NRPT entries set by group policy
+- suppress nonfunctional link-local IPv6 addresses on Tailscale interface, Powershell `ping (hostname)` now works correctly
+- set AllowSameVersionUpgrades attribute on MajorUpgrade tag in Windows MSI script
 
 ### macOS
 - suppress unnecessary routing table rewrites if there are no actual changes, avoid spurious "network changed" errors in Chrome
-- 100.64.0.0/10
+- 100.64.0.0/10 (?)
 
 ### iOS
-- min-version is iOS15
+- the minimum iOS version is now iOS15, which makes substantially more memory available
 - add portmapper support for NAT-PMP, PCP, UPnP
 - add MagicDNS support for TCP
 
 ### Android
-- Android can now be an exit node. This functionality was available but hidden in the last several releases.
+- Android can now be an exit node. This functionality was available but hidden in the last several releases
