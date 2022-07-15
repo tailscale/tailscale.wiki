@@ -5,7 +5,7 @@
 - add `ExitNodeStatus` to `tailscale status --json`
 
 ### Linux
-- implement specific DNS support for AWS, Google Cloud, and Azure to add internal split DNS domain
+- implement specific DNS support for AWS, Google Cloud, and Azure to add internal split DNS domain & fallback DNS
 
 ### Windows
 - set registry values to not send DNS changes concerning our interface to AD domain controllers
