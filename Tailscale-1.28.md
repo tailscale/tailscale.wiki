@@ -2,12 +2,10 @@
 - MagicDNS recursive resolution returns SERVFAIL if all upstream resolvers fail
 - fix `tailscale ping -c N` to properly exit after N ping requests even if there are timeouts
 - portmapper: send discovery packet for IGD specifically, some routers don't respond to `ssdp:all`
-- `tailscale up --operator=""` will correctly remove a previously set operator account
 - add `ExitNodeStatus` to `tailscale status --json`
 
 ### Linux
 - implement specific DNS support for AWS, Google Cloud, and Azure to add internal split DNS domain
-- fix Tailscale SSH support for Arch Linux
 
 ### Windows
 - set registry values to not send DNS changes concerning our interface to AD domain controllers
@@ -16,7 +14,6 @@
 - set AllowSameVersionUpgrades attribute on MajorUpgrade tag in Windows MSI script
 
 ### macOS
-- suppress unnecessary routing table rewrites if there are no actual changes, avoid spurious "network changed" errors in Chrome
 - 100.64.0.0/10 (?)
 
 ### iOS
