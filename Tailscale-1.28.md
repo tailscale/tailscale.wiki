@@ -17,8 +17,7 @@
 - 100.64.0.0/10 (?)
 
 ### iOS
-- the minimum iOS version is now iOS15, which makes substantially more memory available
-- the App Store will offer Tailscale 1.26.2 for iOS 13 and 14 devices
+- the minimum iOS version is now iOS15, which makes substantially more memory available (the App Store will offer Tailscale 1.26.2 for iOS 13 and 14 devices)
 - add portmapper support for NAT-PMP, PCP, UPnP
 - add MagicDNS support for TCP
 
