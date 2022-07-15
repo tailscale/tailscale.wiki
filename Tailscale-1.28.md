@@ -25,4 +25,4 @@
 - add MagicDNS support for TCP
 
 ### Android
-- Android can now be an exit node. This functionality was available but hidden in the last several releases
+- Android can now be an exit node (previously available but hidden)
