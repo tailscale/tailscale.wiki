@@ -3,6 +3,7 @@
 ### Linux
 
 ### Windows
+- notice when group policy entries change and move our NRPT rules between the local and group policy subkeys as needed
 
 ### macOS
 
