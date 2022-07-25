@@ -1,4 +1,5 @@
 ## All Platforms
+- delete ephemeral nodes immediately if they `tailscale logout`
 
 ### Linux
 
