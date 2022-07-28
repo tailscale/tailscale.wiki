@@ -11,4 +11,4 @@
 ### iOS
 
 ### Android
-- Fix Google Stadia, Android Auto, and Messages RCS with the VPN active.
+- Fix Google Stadia, Android Auto, GoPro, and Messages RCS with the VPN active.
