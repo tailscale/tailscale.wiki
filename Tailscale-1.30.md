@@ -13,3 +13,6 @@
 ### Android
 - Fix Google Stadia, Android Auto, GoPro, and Messages RCS with the VPN active.
 - Allow coordination server URL to be set, for Headscale. Click the Authentication menu three times quickly to enable.
+
+### OpenBSD
+- support functioning as a subnet router or exit node using hybrid netstack mode
