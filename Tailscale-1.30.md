@@ -10,7 +10,7 @@
 - 100.100.100.100 will respond with SERVFAIL if there are no upstream resolvers
 - fix race in derper with manual certificates. If you run custom derpers with manual certificates, you should update
 - tsnet ephemeral nodes will delete themselves on `Close()`
-- netcheck tests IPv6 connectivity
+- report whether host kernel supports IPv6
 
 
 ### Linux
