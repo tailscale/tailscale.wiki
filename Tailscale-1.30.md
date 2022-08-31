@@ -39,6 +39,6 @@
 ### OpenBSD
 - support functioning as a subnet router or exit node using hybrid netstack mode
 
-### Other
+## Other
 - accommodate shared nodes in nginx-auth
 - fix race in derper (Custom DERP servers) with manual certificates.
