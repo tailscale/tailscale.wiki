@@ -20,7 +20,7 @@
 - avoid 2.3 second DNS lookup delay when Smart Name Resolution is enabled by adding MagicDNS names to hosts file
 - disable NetBIOS nameservice on Tailscale intefaces
 - update Proxy support
-- add native ARM build for backend Tailscale service
+- add native ARM build for backend Tailscale service (only in NSIS installer in this release)
 
 ### macOS
 - report variant (App Store, macSys) in the About box
