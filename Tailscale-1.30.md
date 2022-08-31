@@ -33,7 +33,7 @@
 
 ### Android
 - Fix Google Stadia, Android Auto, GoPro, and Messages RCS with the VPN active.
-- Allow coordination server URL to be set, for Headscale. Click the Authentication menu three times quickly to enable.
+- Allow coordination server URL to be set. Click the Authentication menu three times quickly to enable.
 
 ### Synology
 - fix `/dev/net` permissions in `tailscale configure-host`
