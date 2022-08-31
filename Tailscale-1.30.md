@@ -22,11 +22,14 @@
 - avoid 2.3 second DNS lookup delay when Smart Name Resolution is enabled by adding MagicDNS names to hosts file
 - disable NetBIOS nameservice on Tailscale intefaces
 - update Proxy support
-- add native ARM build
+- add native ARM build for backend Tailscale service
 
 ### macOS
+- report variant (App Store, macSys) in the About box
 
 ### iOS
+- fix potential crash in notification handling
+- fix dismissing of error indication if a bugreport fails
 
 ### Android
 - Fix Google Stadia, Android Auto, GoPro, and Messages RCS with the VPN active.
