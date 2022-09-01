@@ -2,7 +2,7 @@
 
 ## Real-time resources
 
-* **Slack**: https://tailscale-users.slack.com/ ([invite link](https://join.slack.com/t/tailscale-users/shared_invite/zt-gy07tknb-nZq10Bpw5MlZyDzP2dMmdw))
+* **Discourse**: https://forum.tailscale.com/
 * **IRC**: #tailscale on [libera.chat](https://libera.chat)
 
 ## Bug tracker
