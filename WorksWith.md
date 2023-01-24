@@ -1,5 +1,9 @@
 List of other software and services that Tailscale works with, alphabetically:
 
+* **Caddy**
+  * https://tailscale.com/blog/caddy/
+  * https://caddy.community/t/https-in-your-vpn-caddy-now-uses-tls-certificates-from-tailscale/15380
+  * https://github.com/tailscale/caddy-tailscale
 * **ConductorOne**
   * https://tailscale.com/blog/conductorone/
 * **Connectci** / **Pulumi**
