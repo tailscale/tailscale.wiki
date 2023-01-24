@@ -1,5 +1,9 @@
 List of other software and services that Tailscale works with, alphabetically:
 
+* **AWS App Runner**
+  * https://tailscale.com/kb/1127/aws-app-runner/
+* **AWS Lambda**
+  * https://tailscale.com/kb/1113/aws-lambda/
 * **Caddy**
   * https://tailscale.com/blog/caddy/
   * https://caddy.community/t/https-in-your-vpn-caddy-now-uses-tls-certificates-from-tailscale/15380
@@ -14,6 +18,8 @@ List of other software and services that Tailscale works with, alphabetically:
   * https://tailscale.com/blog/pulumi-connecti/
 * **Docker Desktop**
   * https://tailscale.com/blog/docker/
+* **Fly**
+  * https://tailscale.com/kb/1132/flydotio/
 * **GitHub Codespaces**
   * https://tailscale.com/blog/github-codespaces/
 * **Gitpod**
