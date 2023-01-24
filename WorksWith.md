@@ -4,6 +4,10 @@ List of other software and services that Tailscale works with, alphabetically:
   * https://tailscale.com/blog/caddy/
   * https://caddy.community/t/https-in-your-vpn-caddy-now-uses-tls-certificates-from-tailscale/15380
   * https://github.com/tailscale/caddy-tailscale
+* **code-server**
+  * https://tailscale.com/kb/1164/codeserver/
+* **Coder**
+  * https://tailscale.com/kb/1163/coder/
 * **ConductorOne**
   * https://tailscale.com/blog/conductorone/
 * **Connectci** / **Pulumi**
@@ -24,6 +28,10 @@ List of other software and services that Tailscale works with, alphabetically:
   * https://tailscale.com/blog/sync-okta-groups/
 * **Opal**
   * https://tailscale.com/blog/opal/
+* **OPNsense**
+  * https://tailscale.com/kb/1097/install-opnsense/
+* **pfSense**
+  * https://tailscale.com/kb/1146/pfsense/
 * **QNAP**
   * https://tailscale.com/kb/1074/connect-to-your-nas/
 * **Sym**
