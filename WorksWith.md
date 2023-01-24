@@ -24,10 +24,16 @@ List of other software and services that Tailscale works with, alphabetically:
   * https://tailscale.com/blog/sync-okta-groups/
 * **Opal**
   * https://tailscale.com/blog/opal/
+* **QNAP**
+  * https://tailscale.com/kb/1074/connect-to-your-nas/
 * **Sym**
   * https://tailscale.com/blog/sym/
+* **Synology**
+  * https://tailscale.com/kb/1131/synology/
 * **Terraform**
   * https://tailscale.com/blog/terraform/
 * **Traefik**
   * https://doc.traefik.io/traefik/master/https/tailscale/
   * https://tailscale.com/kb/1234/traefik-certificates/
+* **Unraid**
+  * https://github.com/deasmi/unraid-tailscale
