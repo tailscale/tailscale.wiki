@@ -13,11 +13,13 @@ Any security proxy on the network/router?
 A non-exhaustive list of other software that may or may not cause problems, depending on OS/versions/configs:
 
 * Apple Private Relay
+* Apple Screen Time (with content controls)
 * Avast
 * Clash, ClashX, Clash Pro X
 * Cloudflare Warp
 * Crowdstrike Falcon
 * GlobalProtect VPN
+* Little Snitch
 * Mullvad
 * Netskope
 * PIA
