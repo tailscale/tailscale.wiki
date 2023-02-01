@@ -25,6 +25,7 @@ A non-exhaustive list of other software that may or may not cause problems, depe
 * PIA
 * TunnelBear
 * VMWare Carbon Black
+* Webroot
 * Wireguard
 * ZeroTier
 
