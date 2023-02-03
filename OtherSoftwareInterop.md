@@ -6,7 +6,7 @@ When debugging issues where Tailscale doesn't work, we generally start by trying
 
 # Are you running... ?
 
-Are you running any other networking, VPN, endpoint security, antivirus, or other security software?
+Are you running any other networking, VPN, endpoint security, antivirus, virtualization or other security software?
 
 Any security proxy on the network/router?
 
@@ -20,6 +20,7 @@ A non-exhaustive list of other software that may or may not cause problems, depe
 * Crowdstrike Falcon
 * GlobalProtect VPN
 * Little Snitch
+* McAfee LiveSafe
 * Mullvad
 * Netskope
 * PIA
@@ -28,6 +29,8 @@ A non-exhaustive list of other software that may or may not cause problems, depe
 * VMWare Carbon Black
 * Webroot
 * Wireguard
+* VirtualBox
+* VMWare
 * ZeroTier
 
 Please let us know if you're running one of those, or similar programs. On some operating systems Tailscale is not even able to detect the presence of those programs due to sandboxing.
