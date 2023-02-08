@@ -18,6 +18,8 @@ A non-exhaustive list of other software that may or may not cause problems, depe
 * Clash, ClashX, Clash Pro X
 * Cloudflare Warp
 * Crowdstrike Falcon
+* Docker Desktop
+* FortiClient
 * GlobalProtect VPN
 * Little Snitch
 * McAfee LiveSafe
@@ -31,6 +33,7 @@ A non-exhaustive list of other software that may or may not cause problems, depe
 * Wireguard
 * VirtualBox
 * VMWare
+* WSL
 * ZeroTier
 
 Please let us know if you're running one of those, or similar programs. On some operating systems Tailscale is not even able to detect the presence of those programs due to sandboxing.
