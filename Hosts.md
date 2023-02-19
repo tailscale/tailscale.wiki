@@ -62,16 +62,16 @@ The 5 primary platforms that Tailscale runs on are:
   * works: https://github.com/tailscale/tailscale/issues/243#issuecomment-692432446 ("ER-12 is mips and ER-10X is mipsle")
   * bug to make official package & document it all: https://github.com/tailscale/tailscale/issues/735 
 * PFsense:
-  * Tailscale run on FreeBSD and OPNsense (below) so it should work similarly
+  * Available as a pfSense package
 * OPNsense:
   * see https://tailscale.com/kb/1097/install-opnsense
 * Surface Pro X (windows/amd64):
   * works as of Tailscale 1.4: https://github.com/tailscale/tailscale/issues/462
 * Synology:
   * works: https://github.com/tailscale/tailscale-synology (courtesy [@nirev](https://github.com/nirev), who transferred it to the Tailscale GitHub org for co-maintenance with us)
-  * subnet routing doesn't yet work: https://github.com/tailscale/tailscale/issues/451
+  * is in the Synology Package Center
 * QNAP NAS:
-  * works: https://github.com/ivokub/tailscale-qpkg
+  * works: https://github.com/tailscale/tailscale-qpkg/
   * tracking bug for newer, automated builds: https://github.com/tailscale/tailscale/issues/1346
 * Netgear ReadyNAS:
   * Debian-based; existing packages likely work?
