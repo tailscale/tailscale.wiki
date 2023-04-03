@@ -51,8 +51,6 @@ $ tailscale status
 
 Enjoy.
 
-Use https://forum.tailscale.com/ for support.
-
 ## Comparison to GUI version
 
 Compared to the GUI version of Tailscale, running `tailscaled` instead has the following differences:
