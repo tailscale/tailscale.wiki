@@ -8,7 +8,7 @@ This page is about how to use the open source, non-GUI `tailscaled` and `tailsca
 
 ## Install Go
 
-Install Go 1.20 (or whatever the most recently released Go version is) from https://golang.org/dl/ or Homebrew, etc. Tailscale always requires the most recent Go version and doesn't support older ones.
+Install Go 1.21 (or whatever the most recently released Go version is) from https://golang.org/dl/ or Homebrew, etc. Tailscale always requires the most recent Go version and doesn't support older ones.
 
 ## Compile Tailscale
 
