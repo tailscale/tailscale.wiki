@@ -1,6 +1,6 @@
 # Reporting Connectivity Problems
 
-To report a connectivity problem, please include the following with any email to support@tailscale.com or https://forum.tailscale.com/ ....
+To report a connectivity problem, please include the following with any email to support@tailscale.com:
 
 * source IP
 * destination IP (and ideally port)
