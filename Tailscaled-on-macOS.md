@@ -1,8 +1,8 @@
 # tailscaled on macOS
 
-There are [multiple ways to use Tailscale on macOS](https://tailscale.com/kb/1065/macos-variants/).
+There are [multiple ways to use Tailscale on macOS](https://tailscale.com/kb/1065/macos-variants/). The recommended way is to always install the **Standalone variant**, available for download from the Tailscale website.
 
-This page is about how to use the open source, non-GUI `tailscaled` and `tailscale` binaries.
+This page is about how to use the open source, non-GUI `tailscaled` and `tailscale` binaries. This is only recommended for advanced users.
 
 # Requirements
 
