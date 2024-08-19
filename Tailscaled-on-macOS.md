@@ -55,9 +55,10 @@ Enjoy.
 
 Compared to the GUI version of Tailscale, running `tailscaled` instead has the following differences:
 
-* `tailscaled` on macOS is much newer and less tested, but it seems to all work.
+* `tailscaled` on macOS is less tested.
 * the App Store version uses the Apple Network Extension API; `tailscaled` uses the `/dev/utun` TUN interface
-* MagicDNS works, but you need to set 100.100.100.100 as your DNS server yourself. It doesn't yet change your DNS config.
+* MagicDNS works, but you need to set `100.100.100.100` as your DNS server yourself. It doesn't change your DNS config.
 * `tailscaled` can run at system boot before any user has logged in (e.g. letting you VNC to your computer after a power outage)
 * is fully open source (Tailscale GUI parts aren't open source on non-free operating systems)
 
+Refer to the [comparison](https://tailscale.com/kb/1065/macos-variants) available in the Tailscale KB for more details.
