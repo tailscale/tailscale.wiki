@@ -8,7 +8,7 @@ This page is about how to use the open source, non-GUI `tailscaled` and `tailsca
 
 ## Install Go
 
-Install Go 1.21 (or whatever the most recently released Go version is) from https://golang.org/dl/ or Homebrew, etc. Tailscale always requires the most recent Go version and doesn't support older ones.
+Install Go 1.25 (or whatever the most recently released Go version is) from https://golang.org/dl/ or Homebrew, etc. Tailscale always requires the most recent Go version and doesn't support older ones.
 
 ## Compile Tailscale
 
@@ -62,3 +62,16 @@ Compared to the GUI version of Tailscale, running `tailscaled` instead has the f
 * is fully open source (Tailscale GUI parts aren't open source on non-free operating systems)
 
 Refer to the [comparison](https://tailscale.com/kb/1065/macos-variants) available in the Tailscale KB for more details.
+
+# Installing tailscaled from homebrew
+
+If you don't want to build it yourself, you can also use homebrew:
+
+```
+$ brew install --formula tailscale
+$ sudo brew services start tailscale
+$ sudo tailscale up
+$ sudo tailscale status
+```
+
+See https://github.com/tailscale/tailscale/issues/10558 for background. Thanks to @DilumAluthge!
